@@ -1,0 +1,8 @@
+<svg id="delicious_Layer_1" viewBox="0 0 100 100" width="32" height="32" baseProfile="tiny" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+        :root, .palette0 {color: currentColor;
+            --color0: #000;
+        }
+    </style>
+    <path fill="currentColor" d="M49.761 49.391H25.113V74.04h25.126V49.391h24.648V24.742H49.761zM50 0C22.386 0 0 22.386 0 50s22.386 50 50 50 50-22.386 50-50S77.614 0 50 0zM78 24.741V49.39 72.556v4.596h-6.628-21.133H22v-0.344-2.77-24.647-21.953-5.809h6.628 21.133 28.238v1.556H78z" />
+</svg>

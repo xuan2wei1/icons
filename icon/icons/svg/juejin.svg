@@ -1,0 +1,8 @@
+<svg viewBox="0 0 1024 1024" width="32" height="32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+        :root, .palette0 {color: currentColor;
+            --color0: #000;
+        }
+    </style>
+    <path fill="currentColor" d="M512 815 960 463l65 53-512 407L-1 516l65-53zM512 493 754 301l67 50-309 246-308-244 62-53zM612 186 512 267 407 185l104-81z" />
+</svg>

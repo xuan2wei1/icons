@@ -1,0 +1,15 @@
+<svg viewBox="0 0 400 400" width="32" height="32" preserveAspectRatio="xMidYMid meet" version="1.0" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+        :root, .palette0 {color: currentColor;
+            --color0: #000;
+        }
+    </style>
+    <metadata>
+        Created by potrace 1.16, written by Peter Selinger 2001-2019
+    </metadata>
+    <g fill="currentColor" transform="matrix(0.1, 0, 0, -0.1, 0, 400)">
+        <path d="M130 1915V700h140 140v728c0 657-9 1056-26 1230-3 34-2 62 2 62 5 0 129-202 276-448s418-700 603-1010l336-562 177 2 177 3v1210 1210l-144 3-143 3 6-883c4-486 10-935 14-998s5-118 2-123c-5-5-1003 1652-1180 1960l-25 43H308 130z" />
+        <path d="M2572 1918l3-1213 648-3 647-2v140 140h-495-495v1075 1075h-155-155z" />
+        <path d="M997 3c552-2 1454-2 2006 0 551 1 100 2-1003 2S446 4 997 3z" />
+    </g>
+</svg>

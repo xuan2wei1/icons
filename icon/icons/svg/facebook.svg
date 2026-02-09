@@ -1,0 +1,8 @@
+<svg id="facebook_Layer_1" viewBox="0 0 100 100" width="32" height="32" baseProfile="tiny" overflow="visible" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+        :root, .palette0 {color: currentColor;
+            --color0: #000;
+        }
+    </style>
+    <path fill="currentColor" d="M50 0C22.386 0 0 22.386 0 50s22.386 50 50 50 50-22.386 50-50S77.614 0 50 0zM61.824 49.5h-7.592V77H42.855V49.5h-5.688v-9.48h5.688v-5.688C42.855 26.6 46.066 22 55.184 22h7.594v9.479h-4.744c-3.551 0-3.787 1.325-3.787 3.797l-0.014 4.743h8.6z" />
+</svg>

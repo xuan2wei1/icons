@@ -1,0 +1,8 @@
+<svg viewBox="0 0 24 24" fill="currentColor" width="32" height="32" role="img" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+        :root, .palette0 {color: currentColor;
+            --color0: #000;
+        }
+    </style>
+    <path d="M4.5 7.5A1.5 1.5 0 0 1 6 9v10.5A1.5 1.5 0 0 1 4.5 21h-3C0.673 21 0 20.328 0 19.5V9c0-0.828 0.673-1.5 1.5-1.5zM13.5 3A1.5 1.5 0 0 1 15 4.5v15a1.5 1.5 0 0 1-1.5 1.5h-3C9.673 21 9 20.328 9 19.5v-15C9 3.672 9.673 3 10.5 3zM22.5 10.5A1.5 1.5 0 0 1 24 12v7.5a1.5 1.5 0 0 1-1.5 1.5h-3a1.5 1.5 0 0 1-1.5-1.5V12a1.5 1.5 0 0 1 1.5-1.5z" />
+</svg>

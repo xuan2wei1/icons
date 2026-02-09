@@ -1,0 +1,8 @@
+<svg id="cargo_Layer_1" viewBox="0 0 100 100" width="32" height="32" baseProfile="tiny" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+        :root, .palette0 {color: currentColor;
+            --color0: #000;
+        }
+    </style>
+    <path fill="currentColor" d="M50 0C22.386 0 0 22.386 0 50s22.386 50 50 50 50-22.386 50-50S77.614 0 50 0zM38.453 81.351 46.486 55.24H30.047l29.721-40.238-9.822 28.1h20.01z" />
+</svg>

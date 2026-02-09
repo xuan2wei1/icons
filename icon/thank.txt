@@ -1,0 +1,13 @@
+少量網站圖標素材
+https://github.com/dmego/home.github.io
+https://www.svgrepo.com
+https://worldvectorlogo.com/zh/logo/tencent-qq
+某些網站官網提供下載圖標，鏈接在此不表
+
+大部分圖標來源
+https://github.com/tombryan/social-icon-font licensed under OFL, Version 1.1
+
+使用的繪圖、轉換、打包工具
+https://www.jyshare.com/more/svgeditor/
+https://ezgif.com/png-to-svg
+https://icomoon.io/new-app/

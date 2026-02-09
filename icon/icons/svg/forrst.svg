@@ -1,0 +1,8 @@
+<svg id="forrst_Layer_1" viewBox="0 0 100 100" width="32" height="32" baseProfile="tiny" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+        :root, .palette0 {color: currentColor;
+            --color0: #000;
+        }
+    </style>
+    <path fill="currentColor" d="M50 0C22.386 0 0 22.386 0 50s22.386 50 50 50 50-22.386 50-50S77.614 0 50 0zM53.273 80.305V70.121l10.477-5.354-0.928-1.816-9.549 4.881V62.73l6.197-3.168-0.93-1.814-5.268 2.693v-7.748H46.76v11.588l-4.934-3.613-1.205 1.645 6.139 4.496v13.496H22.5l13.75-32.15 13.748-32.152 13.75 32.152 13.752 32.15z" />
+</svg>

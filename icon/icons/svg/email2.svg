@@ -1,0 +1,8 @@
+<svg id="email2_Layer_1" viewBox="0 0 100 100" width="32" height="32" baseProfile="tiny" overflow="hidden" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+        :root, .palette0 {color: currentColor;
+            --color0: #000;
+        }
+    </style>
+    <path fill="currentColor" d="M50 0C22.386 0 0 22.386 0 50s22.386 50 50 50 50-22.386 50-50S77.614 0 50 0zM19.188 72.951V72.85l24.708-23.145 6.103 5.597 5.967-5.472 24.682 23.121zM80.81 70.861 57.175 48.721 80.81 27.048 49.999 50 19.188 27.048 42.687 48.595 19.188 70.609V27.048H80.81z" />
+</svg>
